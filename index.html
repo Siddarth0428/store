@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Srinidhi pujar provision Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#0ea5e9" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="OneMart Home">
+        <span class="brand-mark" aria-hidden="true">◼</span>
+        <span class="brand-name">OneMart</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+          <span class="hamburger" aria-hidden="true"></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <div id="nav-menu" class="nav-menu" data-nav-menu>
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#categories" class="nav-link">Categories</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="#login" class="nav-link">Login</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search" role="search" aria-label="Search products">
+          <input type="search" id="searchInput" placeholder="Search items…" autocomplete="off" />
+          <button type="submit" class="icon-btn" aria-label="Search">
+            <span aria-hidden="true">🔎</span>
+          </button>
+        </form>
+
+        <button class="icon-btn cart-btn" type="button" id="openCart" aria-label="Open cart">
+          <span aria-hidden="true">🛒</span>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Everyday essentials, delivered fast</p>
+          <h1>Shop smarter at <span class="gradient-text">OneMart</span></h1>
+          <p class="lead">Fresh groceries, home supplies, and more — all in one place.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#categories">Shop categories</a>
+            <a class="btn btn-ghost" href="#contact">Get support</a>
+          </div>
+          <div class="hero-stats" aria-label="Store highlights">
+            <div class="stat">
+              <div class="stat-num">24/7</div>
+              <div class="stat-label">Live support</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">4.7★</div>
+              <div class="stat-label">Avg rating</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">Fast</div>
+              <div class="stat-label">Local delivery</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Featured categories">
+          <div class="featured">
+            <div class="featured-item">
+              <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=60" alt="Fresh vegetables" loading="lazy" />
+              <div class="featured-meta">
+                <h3>Fresh Groceries</h3>
+                <p>Farm-to-door staples.</p>
+              </div>
+            </div>
+            <div class="featured-item">
+              <img src="https://images.unsplash.com/photo-1580910051074-1f9f2e2e5f8e?auto=format&fit=crop&w=900&q=60" alt="Home essentials" loading="lazy" />
+              <div class="featured-meta">
+                <h3>Home Essentials</h3>
+                <p>Clean, stock, repeat.</p>
+              </div>
+            </div>
+            <div class="featured-item">
+              <img src="https://images.unsplash.com/photo-1585386959984-a4155223e4d0?auto=format&fit=crop&w=900&q=60" alt="Snacks and beverages" loading="lazy" />
+              <div class="featured-meta">
+                <h3>Snacks & Drinks</h3>
+                <p>Grab-and-go favorites.</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card-footer">
+            <span class="badge">New deals weekly</span>
+            <span class="badge badge-blue">Secure checkout</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by category</h2>
+          <p>Tap to view products. Add to cart in one click.</p>
+        </div>
+
+        <div class="category-grid" id="categoryGrid" aria-label="Product categories">
+          <!-- Injected by JS -->
+        </div>
+
+        <div class="products-wrap" aria-live="polite">
+          <div class="products-head">
+            <h3 id="productsTitle">Featured products</h3>
+            <p class="products-sub" id="productsSubtitle">Select a category to see items.</p>
+          </div>
+          <div class="products-grid" id="productsGrid">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="login" class="section section-alt">
+      <div class="container grid-2">
+        <div>
+          <h2>Login</h2>
+          <p>Sign in to track orders and save your cart.</p>
+          <form class="card form" id="loginForm">
+            <label class="field">
+              <span>Email</span>
+              <input name="email" type="email" required placeholder="siddarth3716@gmail.com" />
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input name="password" type="password" required placeholder="sri9008" />
+            </label>
+            <button class="btn btn-primary" type="submit">Sign in</button>
+            <p class="form-note" id="loginMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="card login-card">
+          <h3>Why sign in?</h3>
+          <ul class="checklist">
+            <li>Faster checkout</li>
+            <li>Order tracking</li>
+            <li>Saved shopping lists</li>
+          </ul>
+          <div class="mini-gallery">
+            <img src="https://images.unsplash.com/photo-1582582429543-cee2d7c8f5a8?auto=format&fit=crop&w=1200&q=60" alt="Shopping" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact us</h2>
+          <p>Questions about products, delivery, or returns? We’re here.</p>
+        </div>
+
+        <div class="grid-2 gap-lg">
+          <form class="card form" id="contactForm">
+            <label class="field">
+              <span>Name</span>
+              <input name="name" required placeholder="siddarth" />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input name="email" type="email" required placeholder="siddarth3716@gmail.com" />
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="5" required placeholder="How can we help?"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-note" id="contactMsg" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="card contact-card">
+            <h3>Store support</h3>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-ic" aria-hidden="true">📍</span>
+                <div>
+                  <div class="contact-title">Address</div>
+                  <div class="contact-value">123 Market Street, Your City</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-ic" aria-hidden="true">📞</span>
+                <div>
+                  <div class="contact-title">Phone</div>
+                  <div class="contact-value">+1 (555) 123-4567</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-ic" aria-hidden="true">✉️</span>
+                <div>
+                  <div class="contact-title">Email</div>
+                  <div class="contact-value">support@onemart.example</div>
+                </div>
+              </div>
+            </div>
+            <div class="map">
+              <div class="map-inner" aria-hidden="true"></div>
+              <p class="map-note">Delivery coverage: local & nearby areas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">◼</span>
+        <div>
+          <div class="footer-title">OneMart</div>
+          <div class="footer-sub">Modern general store experience</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#login">Login</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-copy">© <span id="year"></span> OneMart. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true" data-drawer>
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" type="button" id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div id="cartEmpty" class="empty-state">
+        <div class="empty-ic" aria-hidden="true">🛍️</div>
+        <div>
+          <div class="empty-title">Your cart is empty</div>
+          <div class="empty-sub">Add items from the category list.</div>
+        </div>
+      </div>
+
+      <div id="cartItems" class="cart-items" hidden></div>
+    </div>
+
+    <div class="drawer-foot">
+      <div class="cart-summary">
+        <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+        <div class="summary-row"><span>Delivery</span><span id="cartDelivery">$0.00</span></div>
+        <div class="summary-row total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+      </div>
+      <button class="btn btn-primary w100" id="checkoutBtn" type="button">Checkout</button>
+      <p class="form-note small" id="checkoutMsg" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
